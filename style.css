@@ -34,8 +34,8 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
 nav { display: flex; align-items: center; gap: clamp(.8rem, 2.6vw, 2.2rem); }
 nav a { font-size: .875rem; color: var(--muted); text-decoration: none; padding-block: 10px; }
 nav a:hover, .footer a:hover { color: var(--paper); text-decoration: underline; }
-.hero { display: grid; grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr); align-items: center; gap: clamp(1.5rem, 4.4vw, 4rem); padding-block: clamp(3.8rem, 7vw, 6.75rem); }
-.intro h1 { font-size: clamp(3.25rem, 6.1vw, 5rem); margin: .65rem 0 1.25rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr); align-items: center; gap: clamp(1.5rem, 3.3vw, 3rem); padding-block: clamp(3.8rem, 7vw, 6.75rem); }
+.intro h1 { font-size: clamp(2.65rem, 4.5vw, 4.25rem); margin: .65rem 0 1.25rem; }
 .eyebrow { color: var(--teal); font-weight: 700; letter-spacing: .095em; font-size: .875rem; text-transform: uppercase; }
 .intro .eyebrow { display: flex; align-items: center; gap: .7rem; }
 .intro .eyebrow span { background: var(--border); height: 1px; width: 22px; }
@@ -50,10 +50,9 @@ nav a:hover, .footer a:hover { color: var(--paper); text-decoration: underline; 
 .primary:hover { background: #a7efe3; }
 .scenario-note { margin-top: .7rem; color: var(--quiet); font-size: .875rem; }
 .map-frame { overflow: hidden; border: 1px solid var(--border); border-radius: 8px; background: var(--panel); }
-.figure-bar { display: flex; justify-content: space-between; gap: .8rem; padding: .75rem 1rem; color: var(--muted); letter-spacing: .075em; font-size: .8125rem; font-weight: 700; }
-.figure-bar span:first-child { color: var(--teal); }
-.map-frame a { display: block; }
-.map-frame a:focus-visible { outline-offset: -5px; }
+.figure-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .2rem .8rem; padding: .7rem 1rem; font-size: .875rem; font-weight: 700; }
+.figure-bar span { color: var(--paper); }
+.figure-bar a { display: inline-flex; align-items: center; min-height: 32px; }
 figcaption { padding-top: .65rem; color: var(--quiet); font-size: .8125rem; }
 .section { border-top: 1px solid var(--border); padding-block: clamp(2.45rem, 5.2vw, 4.8rem); }
 .section-head { display: grid; gap: .65rem; margin-bottom: 1.6rem; }
